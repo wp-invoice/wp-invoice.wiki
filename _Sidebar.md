@@ -2,8 +2,6 @@
 - [Home](/UsabilityDynamics/wp-invoice/wiki)
 - [API](/UsabilityDynamics/wp-invoice/wiki/API)
 
-### Test
-
 ### Support
 - [Forum](http://UsabilityDynamics.com/forums)
 - [Suggestions](http://feedback.usabilitydynamics.com/forums/9692-wp-invoice)

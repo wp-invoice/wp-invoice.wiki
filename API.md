@@ -1,5 +1,9 @@
 XML-RPC based API for interacting with the internal WP-Invoice API.
 
+Original WordPress XML-RPC API (http://codex.wordpress.org/XML-RPC_WordPress_API)
+
+Extending (http://codex.wordpress.org/XML-RPC_Extending)
+
 ***
 
 ### XML-RPC Method

@@ -45,7 +45,7 @@ Credentials are simply WordPress login and password of WordPress user.
 
 ### Internal Method Arguments
 
-It is the third argument that should contain an Associative Array of parameters. It varies depends on methods.
+It is the third argument that should contain an Associative Array of parameters. It varies depending on methods.
 
 ***
 

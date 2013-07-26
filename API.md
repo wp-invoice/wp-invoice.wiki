@@ -15,4 +15,4 @@ There is a single XML-RPC method **`wp.invoice`** which is in fact used as somet
 ### Internal Methods
 
 Current API is new and we are going to add new methods for some time. Currently available methods:
-
+soon

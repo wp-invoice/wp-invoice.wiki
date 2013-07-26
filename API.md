@@ -12,7 +12,7 @@ There is a single XML-RPC method **`wp.invoice`** which is in fact used as somet
 
 1. [Internal Method Name](/UsabilityDynamics/wp-invoice/wiki/API#internal-methods)
 2. [Credentials](/UsabilityDynamics/wp-invoice/wiki/API#credentials)
-3. Internal Method Arguments
+3. [Internal Method Arguments](/UsabilityDynamics/wp-invoice/wiki/API#internal-method-arguments)
 
 ***
 
@@ -40,6 +40,12 @@ Method: `delete_invoice`
 ### Credentials
 
 Credentials are simply WordPress login and password of WordPress user.
+
+***
+
+### Internal Method Arguments
+
+The third argument that should contain an Associative Array of parameters. It varies depends on methods.
 
 ***
 

@@ -1,8 +1,6 @@
 ### Overview
 - [Home](/UsabilityDynamics/wp-invoice/wiki)
-
-### API
-- [Home](/UsabilityDynamics/wp-invoice/wiki/API)
+- [API](/UsabilityDynamics/wp-invoice/wiki/API)
 
 ### Support
 - [Forum](http://UsabilityDynamics.com/forums)

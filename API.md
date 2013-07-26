@@ -41,6 +41,8 @@ Method: `delete_invoice`
 
 Credentials are simply WordPress login and password of WordPress user.
 
+***
+
 ### Examples
 
 **Creating an invoice**

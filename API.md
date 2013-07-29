@@ -45,7 +45,7 @@ Credentials are simply WordPress login and password of WordPress user.
 
 ### Internal Method Arguments
 
-It is the third argument that should contain an Associative Array of parameters. It varies depending on methods.
+It is the third argument that should contain an Associative Array of parameters. It varies depending on methods. Detailed lists of arguments you can find in WP-Invoice installation. Settings->Help->WP-Invoice XML-RPC API Reference. 
 
 ***
 

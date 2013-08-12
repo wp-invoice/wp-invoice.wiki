@@ -40,6 +40,16 @@ Refund invoice by ID. Note that it does not do refund on merchant side.
 
 Method: `refund_invoice`
 
+##### Pay Invoice
+Pay invoice by ID
+
+Method: `pay_invoice`
+
+##### Update Invoice
+Update some of the invoice attributes.
+
+Method: `update_invoice`
+
 ***
 
 ### Credentials

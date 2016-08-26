@@ -44,7 +44,7 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Customize invoice notification email per invoice.
 * Invoice notification, reminder and receipt templates.
 
-###Paid options
+###Paid features
 * Download PDF (PDF add-on)
 * Create checkout forms (Single Page Checkout add-on)
 * Send Quotes (Quotes add-on)

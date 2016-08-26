@@ -27,11 +27,13 @@ How it works: you create an invoice from your WordPress installation’s admin s
 
 Since WP-Invoice  4.1.0 there are two new options in Business Process tab. 
 
-Unified Page template gives you ability to have good looking invoice in any theme. And Client Dashboard shows list of all invoices for particular logged in user. Also Client Dashboard available for not logged in user, but with particular link.
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/66627143-business-process-tab.jpg)
+
+Unified Page template gives you ability to have good looking invoice in any theme. 
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/b96a4fad-unified-page-template2.jpg)
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/66627143-business-process-tab.jpg)
+And Client Dashboard shows list of all invoices for particular logged in user. Also Client Dashboard available for not logged in user, but with particular link.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/f7e6be3f-client-dashboard.jpg)
 

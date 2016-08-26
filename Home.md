@@ -26,7 +26,7 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Brand new user interface for much improved invoicing filtering and searching.
 * Partial Payments with minimum amount.
 * Receipt Page with Invoice Log.
-* Per-defined Line Items.
+* Pre-defined Line Items.
 * Discount Line Items.
 * Custom Payment Entry, and administrative adjustments.
 * Customizable Invoice and Receipt Templates.

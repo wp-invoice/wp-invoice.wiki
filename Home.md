@@ -18,3 +18,38 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * PayPal Payments Pro (Add-on)
 * USAePay (Add-on)
 * Mijireh Checkout (Add-on)
+
+### Features
+
+* Free and Paid Add-ons available.
+* [WP-CRM](https://github.com/wp-crm/wp-crm/wiki) Plugin's Integration.
+* Brand new user interface for much improved invoicing filtering and searching.
+* Partial Payments with minimum amount.
+* Receipt Page with Invoice Log.
+* Per-defined Line Items.
+* Discount Line Items.
+* Custom Payment Entry, and administrative adjustments.
+* Customizable Invoice and Receipt Templates.
+* Create invoices from the WordPress control panel.
+* Pre-fill customer information using the WordPress user list.
+* Send invoice notifications to customers with a secured link back to the web-invoice.
+* Setup recurring billings.
+* Force web-invoice pages to be viewed in SSL mode.
+* Archive old invoices.
+* Easily use old invoices as templates for new ones.
+* Dynamic and intuitive user interface.
+* Insert an "Invoice Lookup" form using PHP or WordPress shortcode anywhere.
+* Create users directly from WP-Invoice.
+* Customize billing settings per invoice.
+* Customize invoice notification email per invoice.
+* Invoice notification, reminder and receipt templates.
+
+###Paid options
+* Download PDF (PDF add-on)
+* Create checkout forms (Single Page Checkout add-on)
+* Send Quotes (Quotes add-on)
+* Manage your business locations (Business Location add-on)
+* Export/Import Invoices (Power Tools Add-on).
+* Sales Visualization (Power Tools Add-on).
+* Option to sign invoices (Signature Add-on)
+* Additional payment gateways (PayPal Pro, USAePay, Mijireh Checkout add-ons)

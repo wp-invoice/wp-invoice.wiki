@@ -8,37 +8,6 @@ Adds robust billing and invoicing functionality to your WordPress site.  You can
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill using a credit card or PayPal account, and you are immediately notified.
 ***
-### Advanced Billing and Invoicing all within the familiar WordPress control panel.
-
-![Advanced Billing and Invoicing all within the familiar WordPress control panel.](https://storage.googleapis.com/media.usabilitydynamics.com/2008/12/wpi-overview-hero-splash.jpg "Advanced Billing and Invoicing all within the familiar WordPress control panel.")
-
-### Custom Secure Invoicing
-
-*   Send notifications to customers with a secured link back to the web invoice.
-*   Reminders and customizable invoice and receipt templates
-*   Customize the payment entry, invoice welcome line, and make administrative adjustments.
-*   With premium features like PDF Invoices and Quotes, get complete control of the invoicing experience.
-
-![Custom Secure Invoicing](https://storage.googleapis.com/media.usabilitydynamics.com/publish-after-save2-e1330705695152-250x187.png "Custom Secure Invoicing")
-
-### Multiple Payment Channels
-
-*   Enable or limit clients to choose between PayPal and Credits cards for payments and setup a different payment option for each invoice.
-*   Credit card payments can be accepted via Authorize.net or MerchantPlus NaviGate.
-*   Recurring billing using Authorize.net’s ARB (Automatic Recurring Billing) feature or PayPal with Instant Payment Notification system.
-*   Support for Barclay’s ePDQ and more gateways coming soon!
-
-![Multiple Payment Channels](https://storage.googleapis.com/media.usabilitydynamics.com/paymentwsettings1-e1330705855677-250x187.png "Multiple Payment Channels")>
-
-### Much more than an Invoicing plugin
-
-*   WP-Invoice offers you the flexibility of a smooth functioning user interface which is capable of invoice filtering, searching, invoice archiving and customizable receipts.
-*   Organize and filter your client data as you want, and never miss another invoice again.
-*   Just add clients and let WordPress do the invoicing for you!
-
-![Much more than an Invoicing plugin](https://storage.googleapis.com/media.usabilitydynamics.com/userinfofilled2-e1330705989609-250x187.png "Much more than an Invoicing plugin")
-
-
 ### Available Payment Gateways
 
 * Authorize.net
@@ -49,8 +18,29 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * PayPal Payments Pro (Add-on)
 * USAePay (Add-on)
 * Mijireh Checkout (Add-on)
+### Advanced Billing and Invoicing all within the familiar WordPress control panel.
 
-### Features
+![Advanced Billing and Invoicing all within the familiar WordPress control panel.](https://storage.googleapis.com/media.usabilitydynamics.com/2008/12/wpi-overview-hero-splash.jpg "Advanced Billing and Invoicing all within the familiar WordPress control panel.")
+
+### Custom Secure Invoicing
+
+*   Send notifications to customers with a secured link back to the web invoice.
+*   Reminders and customizable invoice and receipt templates
+*   Make the payment entry, refunds  and administrative adjustments.
+
+### Multiple Payment Channels
+
+*   Enable or limit clients to choose between different payment gateways for payments and setup a different payment option for each invoice.
+
+### Much more than an Invoicing plugin
+
+*   WP-Invoice offers you the flexibility of a smooth functioning user interface which is capable of invoice filtering, searching, invoice archiving.
+*   Organize and filter your client data as you want, and never miss another invoice again.
+*   Just add clients and let WordPress do the invoicing for you!
+
+![Much more than an Invoicing plugin](https://storage.googleapis.com/media.usabilitydynamics.com/userinfofilled2-e1330705989609-250x187.png "Much more than an Invoicing plugin")
+
+### Other Features
 
 * Free and Paid Add-ons available.
 * [WP-CRM](https://github.com/wp-crm/wp-crm/wiki) Plugin's Integration.
@@ -59,11 +49,9 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Receipt Page with Invoice Log.
 * Pre-defined Line Items.
 * Discount Line Items.
-* Custom Payment Entry, and administrative adjustments.
 * Customizable Invoice and Receipt Templates.
 * Create invoices from the WordPress control panel.
 * Pre-fill customer information using the WordPress user list.
-* Send invoice notifications to customers with a secured link back to the web-invoice.
 * Setup recurring billings.
 * Force web-invoice pages to be viewed in SSL mode.
 * Archive old invoices.

@@ -2,7 +2,7 @@
 
 ***
 
-### Billing & Invoicing Plugin for WordPress
+### Billing & Invoicing Plugin for WordPress  - [View how it works.](https://player.vimeo.com/video/27887971?title=0&amp;byline=0&amp;portrait=0)
 
 Adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
 

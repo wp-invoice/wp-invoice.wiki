@@ -4,6 +4,17 @@ This page covers the settings found under the "Main" tab on the WP-Invoice setti
 
 * * *
 
+## Business Settings
+
+These settings will define how your business data appears on invoices, quotes and PDF invoices.
+
+*   **Business Name:** Enter your business name here. This field defaults to the blog name you chose during WordPress’ installation.
+*   **Business Address: **Enter your business address here. It will appear on the invoices and quotes you send.
+*   **Business Phone:** Enter your business phone here. It will appear on the invoices and quotes you send.
+*   **Email Address: **Enter your email address here. It will appear on the invoices and quotes you send.
+
+* * *
+
 ## Advanced Settings
 
 These settings control advanced features that have to do with billing, installation features, design issues and general actions for administrators and developers.
@@ -15,17 +26,6 @@ These settings control advanced features that have to do with billing, installat
 *   **Using GoDaddy Hosting:** If you are running WordPress from GoDaddy, set this field to “**Yes**”. GoDaddy requires a special proxy for credit card transactions that is enabled if set to “**Yes**”.
 *   **Use custom templates:** If checked, WP-Invoice will create a folder called “wpi” in your active template’s folder and save custom templates for invoices there.
 *   **Install/re-install templates:** If checked, WP-Invoice will attempt to install or overwrite the templates described above inside the “wpi” folder in your active theme’s directory. Useful if you have unsuccessfully tried to edit these templates and now they don’t work anymore.
-
-* * *
-
-## Business Settings
-
-These settings will define how your business data appears on invoices, quotes and PDF invoices.
-
-*   **Business Name:** Enter your business name here. This field defaults to the blog name you chose during WordPress’ installation.
-*   **Business Address: **Enter your business address here. It will appear on the invoices and quotes you send.
-*   **Business Phone:** Enter your business phone here. It will appear on the invoices and quotes you send.
-*   **Email Address: **Enter your email address here. It will appear on the invoices and quotes you send.
 
 * * *
 

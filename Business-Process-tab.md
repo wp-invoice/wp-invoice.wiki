@@ -17,8 +17,6 @@ Here you have four choices that will define the way an invoice will appear on th
 
 * * *
 
-[![Invoice creation and viewing settings](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-6.35.18-PM.png)](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-6.35.18-PM.png)
-
 ## After a payment has been completed
 
 Here we have options that will create automatic email notifications on successful payment of an invoice (partial or complete).

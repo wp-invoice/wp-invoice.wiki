@@ -25,20 +25,6 @@ Here you can set, enable or disable the WP-Invoice default style settings. Only 
 
 * * *
 
-## Advanced Settings
-
-These settings control advanced features that have to do with billing, installation features, design issues and general actions for administrators and developers.
-
-*   **Allow Partial Payments:** If this box is checked then you can allow clients to pay a part of the total amount of their pending payments. Note: The partial payments system does not appear if minimum allowed payment on any invoice is greater than the invoice’s balance.
-*   **Show recurring billing options:** If checked, recurring billing options appear in the publish metabox when you are creating or editing an invoice. Only check it if you are interested in accepting recurring payments from your clients.
-*   **Enforce HTTPS on invoice pages:** Only check this box if your have enabled HTTPS (encryption) on your server and wish to force HTTPS encryption on the invoice pages. If you have no idea what HTTPS is better leave it unchecked.
-*   **Minimum user level to manage WP-Invoice:** Created for multi-user sites. Sets the minimum WordPress user level that is necessary for a user to be able to change WP-Invoice settings and create / edit invoices. If you do not allow registrations on your site you can ignore it, although it is recommended that you set it to “**Administrator**”.
-*   **Using GoDaddy Hosting:** If you are running WordPress from GoDaddy, set this field to “**Yes**”. GoDaddy requires a special proxy for credit card transactions that is enabled if set to “**Yes**”.
-*   **Use custom templates:** If checked, WP-Invoice will create a folder called “wpi” in your active template’s folder and save custom templates for invoices there.
-*   **Install/re-install templates:** If checked, WP-Invoice will attempt to install or overwrite the templates described above inside the “wpi” folder in your active theme’s directory. Useful if you have unsuccessfully tried to edit these templates and now they don’t work anymore.
-
-* * *
-
 ## Tax Handling
 
 Here you can set when tax calculation is done (depends on your country’s fiscal system) and you can define a global default tax.
@@ -51,4 +37,16 @@ Here you can set when tax calculation is done (depends on your country’s fisca
 *   **Use Global Tax:** If checked a field appears in which you have to set a **global tax** value. This tax will be applied by default to all invoices and is helpful with situations in which you only use a specific tax amount for all or most of your invoices. You can still change the invoice-specific tax when you edit your invoices.
 
 [![Tax Handling & Advanced Settings](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.19-PM.png)](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.19-PM.png)
+***
 
+## Advanced Settings
+
+These settings control advanced features that have to do with billing, installation features, design issues and general actions for administrators and developers.
+
+*   **Allow Partial Payments:** If this box is checked then you can allow clients to pay a part of the total amount of their pending payments. Note: The partial payments system does not appear if minimum allowed payment on any invoice is greater than the invoice’s balance.
+*   **Show recurring billing options:** If checked, recurring billing options appear in the publish metabox when you are creating or editing an invoice. Only check it if you are interested in accepting recurring payments from your clients.
+*   **Enforce HTTPS on invoice pages:** Only check this box if your have enabled HTTPS (encryption) on your server and wish to force HTTPS encryption on the invoice pages. If you have no idea what HTTPS is better leave it unchecked.
+*   **Minimum user level to manage WP-Invoice:** Created for multi-user sites. Sets the minimum WordPress user level that is necessary for a user to be able to change WP-Invoice settings and create / edit invoices. If you do not allow registrations on your site you can ignore it, although it is recommended that you set it to “**Administrator**”.
+*   **Using GoDaddy Hosting:** If you are running WordPress from GoDaddy, set this field to “**Yes**”. GoDaddy requires a special proxy for credit card transactions that is enabled if set to “**Yes**”.
+*   **Use custom templates:** If checked, WP-Invoice will create a folder called “wpi” in your active template’s folder and save custom templates for invoices there.
+*   **Install/re-install templates:** If checked, WP-Invoice will attempt to install or overwrite the templates described above inside the “wpi” folder in your active theme’s directory. Useful if you have unsuccessfully tried to edit these templates and now they don’t work anymore.

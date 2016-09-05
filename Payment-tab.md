@@ -1,4 +1,4 @@
-## WP-Invoice Settings: Payment
+## Payment
 
 Here you will find the settings that will define how the various payment methods will be managed by the WP-Invoice engine.
 
@@ -14,10 +14,16 @@ Sets the default currency you will use in your invoices. Default value is U.S. D
 
 ## Default Payment Method
 
-Here we choose the default payment method we want to use for invoice payments.
+Here we choose the default payment method we want to use for invoice payments. Here is the list of available payments gateways:
 
-*   **Credit Card:** This allows accepting payments with MerchantPlus.com and other Authorize.net gateways as the default payment method.
-*   **PayPal:** This allows accepting payments with PayPal as the default payment method.
+* MerchantPlus.com and other Authorize.net Gateways
+* PayPal
+* Stripe
+* 2Checkout
+* Interkassa (Eastern Europe)
+* PayPal Payments Pro (Add-on)
+* USAePay (Add-on)
+* Mijireh Checkout (Add-on) Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/) in more than 50 countries.
 
 ## Client can change payment method
 
@@ -27,14 +33,16 @@ If set to yes, the client will be able to choose from the enabled payment method
 
 ## Payment Gateways
 
-*   **MerchantPlus.com and other Authorize.net Gateways:** If checked, the client will be able to pay with credit cards (the Credit Card area appears automatically underneath when you check the box)
-*   **PayPal:** If checked, the client will be able to pay with PayPal (the PayPal area appears automatically underneath when you check the box)
+Choose which payment getaways you want to set up on your site.
+
+*   **MerchantPlus.com and other Authorize.net Gateways:** If checked, the client will be able to pay with credit cards. 
+*   **PayPal:** If checked, the client will be able to pay with PayPal. 
 *   **Stripe**
 *   **InterKassa**
 *   **2Checkout**
 *   **PayPal Pro**
 *   **USA ePay**
-
+*   **Mijireh Checkout** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/)
 * * *
 
 ## Manual Payment Information
@@ -45,7 +53,7 @@ If you don’t want to use payment gateways but offline payments, or if an invoi
 
 ## Payment Module Areas
 
-These areas include the settings for each of the officially WP-Invoice supported gateways. Note that these areas will appear only if you have allowed users to choose the payment method they prefer by checking the "**Client can change payment method"** field on the main Payments settings area and have enabled them with the checkboxes under the "**Payment Gateways**" area.
+These areas include the settings for some of the officially WP-Invoice supported gateways. Note that these areas will appear only if you have allowed users to choose the payment method they prefer by checking the "**Client can change payment method"** field on the main Payments settings area and have enabled them with the checkboxes under the "**Payment Gateways**" area.
 
 * * *
 

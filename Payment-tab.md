@@ -23,7 +23,7 @@ Here we choose the default payment method we want to use for invoice payments. H
 * Interkassa (Eastern Europe)
 * PayPal Payments Pro (Add-on)
 * USAePay (Add-on)
-* Mijireh Checkout (Add-on) Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/) in more than 50 countries.
+* Mijireh Checkout (Add-on) Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
 ## Client can change payment method
 
@@ -43,6 +43,7 @@ Choose which payment getaways you want to set up on your site.
 *   **PayPal Pro**
 *   **USA ePay**
 *   **Mijireh Checkout** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/)
+
 * * *
 
 ## Manual Payment Information

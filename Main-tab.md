@@ -16,8 +16,6 @@ These settings control advanced features that have to do with billing, installat
 *   **Use custom templates:** If checked, WP-Invoice will create a folder called “wpi” in your active template’s folder and save custom templates for invoices there.
 *   **Install/re-install templates:** If checked, WP-Invoice will attempt to install or overwrite the templates described above inside the “wpi” folder in your active theme’s directory. Useful if you have unsuccessfully tried to edit these templates and now they don’t work anymore.
 
-[![Advanced Settings & Checkout SSL](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.43-PM.png)](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.43-PM.png)![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.09.09-PM.png)
-
 * * *
 
 ## Business Settings

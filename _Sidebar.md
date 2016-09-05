@@ -8,5 +8,10 @@
 
 
 ###Get Started
+* [[Main tab]]
+* [[Business Process tab]]
+* [[Payment tab]]
+* [[E-Mail Templates tab]] 
+* [[Line Items Tab]]
 
 ###FAQ

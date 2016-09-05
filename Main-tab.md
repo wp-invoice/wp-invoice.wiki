@@ -8,10 +8,20 @@ This page covers the settings found under the "Main" tab on the WP-Invoice setti
 
 These settings will define how your business data appears on invoices, quotes and PDF invoices.
 
+*   **Business logo:** You can upload your logo. It will appear on the invoices and quotes you send.
 *   **Business Name:** Enter your business name here. This field defaults to the blog name you chose during WordPress’ installation.
 *   **Business Address: **Enter your business address here. It will appear on the invoices and quotes you send.
 *   **Business Phone:** Enter your business phone here. It will appear on the invoices and quotes you send.
 *   **Email Address: **Enter your email address here. It will appear on the invoices and quotes you send.
+
+* * *
+
+## Display Styles
+
+Here you can set, enable or disable the WP-Invoice default style settings. Only change the default values if you are an advanced user who understands CSS styles and is able to create their own stylesheets.
+
+*   **Do not load theme specific styles**: WP-Invoice includes specific CSS files that make invoices look good on the default Twenty Ten, Twenty Eleven and Twenty Twelve themes. If you check this box, the specific stylesheets for the default themes will not be loaded. Advanced users can create their own stylesheets for their themes using the css files located in wp-invoice/core/theme-specific.
+*   **Load default CSS styles on the front-end**: If this is checked then the default WP-Invoice styling (included in wpi-default-style.css) will be used on the front-end to display invoices. Only disable it if you are and advanced user and want to style invoices on your own.
 
 * * *
 
@@ -42,11 +52,3 @@ Here you can set when tax calculation is done (depends on your country’s fisca
 
 [![Tax Handling & Advanced Settings](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.19-PM.png)](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-09-at-5.19.19-PM.png)
 
-## Display Styles
-
-Here you can set, enable or disable the WP-Invoice default style settings. Only change the default values if you are an advanced user who understands CSS styles and is able to create their own stylesheets.
-
-*   **Do not load theme specific styles**: WP-Invoice includes specific CSS files that make invoices look good on the default Twenty Ten, Twenty Eleven and Twenty Twelve themes. If you check this box, the specific stylesheets for the default themes will not be loaded. Advanced users can create their own stylesheets for their themes using the css files located in wp-invoice/core/theme-specific.
-*   **Load default CSS styles on the front-end**: If this is checked then the default WP-Invoice styling (included in wpi-default-style.css) will be used on the front-end to display invoices. Only disable it if you are and advanced user and want to style invoices on your own.
-
-* * *

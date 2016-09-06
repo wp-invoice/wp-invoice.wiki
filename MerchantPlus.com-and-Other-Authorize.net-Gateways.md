@@ -1,5 +1,3 @@
-## MerchantPlus.com and Other Authorize.net Gateways
-
 To enable payments with credit cards and be able to view this area, the **MerchantPlus.com and other Authorize.net Gateways** checkbox under **Payment Gateways** must be checked. WP-Invoice works with any payment processor that has a redirect gateway similar to MerchantPlus or Authorize.Net.
 
 <a class="close" data-dismiss="alert">×</a>

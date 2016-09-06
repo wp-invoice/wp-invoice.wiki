@@ -31,7 +31,7 @@ Choose which payment getaways you want to set up on your site.
 *   **2Checkout**
 *   **[PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
 *   **[USA ePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
-*   **[Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/)
+*   **[Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
 * * *
 

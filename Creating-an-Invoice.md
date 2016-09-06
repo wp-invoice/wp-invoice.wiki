@@ -21,7 +21,7 @@ Should you choose to create a blank invoice, just type in the email address of t
 
 if you have already invoiced that person in the past and saved their name in the interface, you can type some characters of their name, and that person will appear on a drop-down list, on which you can **click and select that person from**. Then you just have to click the “**Create New**” button. You will be automatically redirected to the invoice editing page. 
 
-After that, you are ready to edit the invoice. You will be automatically redirected to the invoice editing page.
+After that, you are ready to edit the invoice. 
 
 **Note:** In this tutorial we assume that this is your first invoice, so the screenshots and explanations will be for empty invoices. 
 
@@ -29,8 +29,10 @@ After that, you are ready to edit the invoice. You will be automatically redirec
 
 If you choose to create an invoice by using an already existing one as a template, you have to click the “**copy from another**” link on the right of the “Create New” button, **after you insert the client’s email address or choose him from the list**. You will instantly see a drop-down list of past invoices and a button to create the new invoice: 
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/copy_from_others.jpg)![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-4.15.30-PM-e1323801236449.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/copy_from_others.jpg)
+
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-4.15.30-PM-e1323801236449.png)
 
 Practically, what happens here is the **duplication of a past invoice,** using the email or preselected client as a recipient. Everything apart from the date and time of the invoice will be copied from the old invoice you choose, including line items and possible discounts (you will be able to see if there is a discount on the selected invoice on the drop-down list of old invoices: 
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/save_from_template-e1323800002322.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/save_from_template-e1323800002322.jpg)

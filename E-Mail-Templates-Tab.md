@@ -32,4 +32,6 @@ There are three fields in each template entry: 
 *   **Subject:** This is the subject of the notification email that the recipient will get. You can use dynamic parameters here.
 *   **Content:** This is the actual email that the recipient will get. You can (and really should) use dynamic parameters here.
 
+####Here is some example of default template:
+
 [![The email content field](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-12-at-1.58.02-PM.png)](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-12-at-1.58.02-PM.png)

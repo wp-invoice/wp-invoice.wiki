@@ -3,6 +3,7 @@
 ###Intro
 * [[Home]]
 * [[Installing]]
+* [[Shortcodes and Widgets]]
 * [[Translating]]
 * [API](/UsabilityDynamics/wp-invoice/wiki/API)
 

@@ -21,6 +21,8 @@ The email template system of WP-Invoice accepts some dynamic parameters that you
 *   **%creator_name%** is replaced by the full name of the related invoice’s creator.
 *   **%creator_email%** is replaced by the email account of the related invoice’s creator.
 *   **%due_date%** is replaced by the related invoice’s due date (if set).
+*   **%type%**  Replaced by Invoice Type. (invoice, recurring invoice, quote)
+*   **%pdf%**  URL to PDF version of invoice.
 
 ## Email Template Entries
 

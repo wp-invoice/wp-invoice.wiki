@@ -15,9 +15,9 @@ How it works: you create an invoice from your WordPress installation’s admin s
 *   **Stripe**
 *   **InterKassa (Eastern Europe)**
 *   **2Checkout**
-*   **[PayPal Pro Add-on](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
-*   **[USA ePay Add-on](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
-*   **[Mijireh Checkout Add-on](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
+*   **[PayPal Pro (Add-on)](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
+*   **[USA ePay (Add-on)](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
+*   **[Mijireh Checkout (Add-on)](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
 ### Advanced Billing and Invoicing all within the familiar WordPress control panel.
 

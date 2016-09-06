@@ -16,9 +16,9 @@
 * [[Line Items Tab]]
 
 ###The Invoicing Process
-* [[Billing with WP-Invoice]]
-* [[Editing an Invoice]]
 * [[Creating an Invoice]]
+* [[Editing an Invoice]]
+* [[Billing with WP-Invoice]]
 
 ###Payment Gateway's Settings
 * [[PayPal]]

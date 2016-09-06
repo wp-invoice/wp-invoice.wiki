@@ -10,23 +10,14 @@ How it works: you create an invoice from your WordPress installation’s admin s
 ***
 ### Available Payment Gateways
 
-*   **[MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)**.
+*   **[MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)**
 *   **[PayPal.](https://github.com/wp-invoice/wp-invoice/wiki/PayPal)** 
 *   **Stripe**
-*   **InterKassa**
+*   **InterKassa (Eastern Europe)**
 *   **2Checkout**
-*   **[PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
-*   **[USA ePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
-*   **[Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
-
-* Authorize.net
-* PayPal
-* Stripe
-* 2Checkout
-* Interkassa (Eastern Europe)
-* PayPal Payments Pro (Add-on)
-* USAePay (Add-on)
-* Mijireh Checkout (Add-on)
+*   **[PayPal Pro Add-on](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
+*   **[USA ePay Add-on](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
+*   **[Mijireh Checkout Add-on](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
 ### Advanced Billing and Invoicing all within the familiar WordPress control panel.
 

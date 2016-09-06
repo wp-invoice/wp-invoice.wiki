@@ -1,5 +1,3 @@
-## Payment
-
 Here you will find the settings that will define how the various payment methods will be managed by the WP-Invoice engine.
 
 * * *

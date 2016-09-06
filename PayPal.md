@@ -1,5 +1,3 @@
-## PayPal
-
 Here are the settings for the PayPal Settings area. It will cover how to set up PayPal payments with WP-Invoice. To enable payments with PayPal and be able to view this area, the** PayPal** checkbox under **Payment Gateways** must be checked.
 
 * * *

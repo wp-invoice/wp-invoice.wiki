@@ -14,4 +14,8 @@
 * [[E-Mail Templates tab]] 
 * [[Line Items Tab]]
 
+###Payment Gateway's Settings
+* [[PayPal]]
+* [[MerchantPlus.com and Other Authorize.net Gateways]]
+
 ###FAQ

@@ -13,6 +13,7 @@ This page will cover the Business Process tab, under WP-Invoice Settings. Here y
 ## When viewing an invoice
 
 *   **Activate Client Dashboard.** Client Dashboard shows list of all invoices for particular logged in user. Also Client Dashboard available for not logged in user, but with particular link.
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/f7e6be3f-client-dashboard.jpg)
 *   **Display dashboard on the X page:** Select the page you want to show Client Dashboard.
 *   **Display invoices on the X page:** Select the page you want to show the current user’s invoices on.
 *   **Replace HTML title with invoice subject when viewing invoice:** If checked, WP-Invoice will replace the HTML title of the invoice viewing page you have selected with the title (subject) of the invoice the user is currently viewing (the text that appears on the browser’s tab, not the header in the page).
@@ -31,6 +32,8 @@ Here you have four choices that will define the way an invoice will appear on th
 *   **Place Above Content: **This option makes the invoice list appear before (above) the content we have set on the invoice display page.
 *   **Replace [wp-invoice] Tag: **With this option we can use the [wp-invoice] shortcode to make the invoice list appear anywhere in between content that we have created for the invoice display page. 
 *   **Unified Page Template** Unified Page template gives you ability to have good looking invoice in any theme. It has it's own design(template), which will be the same in each theme.
+
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/b96a4fad-unified-page-template2.jpg)
 
 * * *
 

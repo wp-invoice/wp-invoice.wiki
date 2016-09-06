@@ -38,23 +38,3 @@ Choose which payment getaways you want to set up on your site.
 ## Manual Payment Information
 
 If you don’t want to use payment gateways but offline payments, or if an invoice has no payment gateways enabled, the text in this field will appear as a message to the customer, offering guidance on how to pay you. Write a short text with your bank account number or any other way you want to accept the offline payment.
-
-* * *
-
-## Payment Module Areas
-
-These areas include the settings for some of the officially WP-Invoice supported gateways. Note that these areas will appear only if you have allowed users to choose the payment method they prefer by checking the "**Client can change payment method"** field on the main Payments settings area and have enabled them with the checkboxes under the "**Payment Gateways**" area.
-
-* * *
-
-### This article will cover the "MerchantPlus.com and other Authorize.net Gateways" area.
-
-## [MerchantPlus.com and Authorize.net](https://cloudfront.usabilitydynamics.com/?tutorials=wp-invoice/merchantplus-com-and-other-authorize-net-gateways)
-
-![authplus](https://storage.googleapis.com/media.usabilitydynamics.com/2011/12/ed9db885-authplus.jpg)
-
-### PAYPAL — Here are the settings for the PayPal Settings area.
-
-## [PayPal](https://cloudfront.usabilitydynamics.com/?tutorials=wp-invoice/paypal)
-
-![paypal-logo](https://storage.googleapis.com/media.usabilitydynamics.com/2011/12/66ca69ad-paypal-logo.jpg)

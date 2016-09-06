@@ -1,25 +1,23 @@
-## Creating an Invoice
-
 Here are the typical steps you take when you want to create a new invoice. Note that screenshots and text you see on this guide may vary with the interface you see on your WP-Invoice installation, due to constant updating of the User Interface.
 
 * * *
 
 To create a new invoice, first step you take is click on “**Add New**”  under the Invoice menu, on the WordPress dashboard of your website / installation.
 
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-3.41.11-PM.jpg)
+
 You should see the new invoice page, which gives you two ways of creating invoices:
 
 *   Creating new, blank invoices
 *   Using an already existing invoice as a template 
 
-We will now see how to do that.
-
-* * *
+We will now see how to do that:
 
 ## Creating a blank invoice
 
 Should you choose to create a blank invoice, just type in the email address of the person you want to invoice and click on the “**Create New**” button as seen on the screenshot below:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/adding_new_client-e1323800068949.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/adding_new_client-e1323800068949.jpg)
 
 if you have already invoiced that person in the past and saved their name in the interface, you can type some characters of their name, and that person will appear on a drop-down list, on which you can **click and select that person from**. Then you just have to click the “**Create New**” button. You will be automatically redirected to the invoice editing page. 
 

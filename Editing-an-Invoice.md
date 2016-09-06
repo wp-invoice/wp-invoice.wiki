@@ -18,7 +18,7 @@ Here’s that area filled in:
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-6.37.03-PM.png)
 
-Now we are ready to add our line items. We can either create new line items or use predefined (default) line items that we have created in the **Predefined Line Items** tab of the WP-Invoice settings screen. To learn how to create Predefined Line Items please visit the [Predefined Line Items settings page](../tutorials/wp-invoice/wp-invoice-settings-predefined-line-items) on our documentation.
+Now we are ready to add our line items. We can either create new line items or use predefined (default) line items that we have created in the **Predefined Line Items** tab of the WP-Invoice settings screen. To learn how to create Predefined Line Items please visit the [Predefined Line Items settings page](https://github.com/wp-invoice/wp-invoice/wiki/Line-Items-Tab) on our documentation.
 
 * * *
 

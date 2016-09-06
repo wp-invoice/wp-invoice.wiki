@@ -1,5 +1,3 @@
-## Editing an Invoice
-
 WP-Invoice was developed keeping both the user’s and his clients’ needs in mind. Our main target was designing the plugin to be both functional and easy to use. For this reason, we built it so it uses the native WordPress post system. In other words, every invoice is a custom-made WordPress post, like the posts and pages you are already familiar with. The first thing you see when you create a new invoice is a page, similar to the native WordPress Post and Page edit page. We will explain the process of editing the invoice by breaking the interface into sections:
 
 * * *
@@ -8,7 +6,7 @@ WP-Invoice was developed keeping both the user’s and his clients’ needs in m
 
 These two fields are the heart of any WordPress post type and an important part of our invoice.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-11.59.29-AM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-11.59.29-AM.png)
 
 *   **The Invoice Description** (or title) is the text you use to name that particular invoice. It can be anything from **a quick description of the sum of your invoice’s items** (e.g. “_Web Design and Development Services_”), a **title to link it to a particular client** or project (“_Invoice for myAwesomeSite.com_”) or your **dog’s name** (“_Foofie_”). Okay, that last one may not be so practical. Remember that you can use the title of the invoice instead of the Invoice Display Page’s title (set under the **Business Process** tab in WP-Invoice settings).
 
@@ -18,7 +16,7 @@ These two fields are the heart of any WordPress post type and an important part 
 
 Here’s that area filled in:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-6.37.03-PM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-6.37.03-PM.png)
 
 Now we are ready to add our line items. We can either create new line items or use predefined (default) line items that we have created in the **Predefined Line Items** tab of the WP-Invoice settings screen. To learn how to create Predefined Line Items please visit the [Predefined Line Items settings page](../tutorials/wp-invoice/wp-invoice-settings-predefined-line-items) on our documentation.
 
@@ -28,7 +26,7 @@ Now we are ready to add our line items. We can either create new line items or u
 
 This metabox is the most important part of your invoice. It allows you to add items (services or products) to your invoice. You generally want to fill these in, that’s how you get paid afterwards.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-5.26.17-PM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-13-at-5.26.17-PM.png)
 
 The fields here are the following:
 
@@ -48,11 +46,11 @@ The fields here are the following:
 
 To add a discount to our invoice, we click on the “Add Discount” button on the bottom of the area.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/adddiscount.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/adddiscount.jpg)
 
 Instantly, a special kind of line appears under the last line item we have entered. What we have here are two fields and a discount type selector drop-down.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-12.43.02-PM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-12.43.02-PM.png)
 
 The fields here are the following:
 
@@ -62,13 +60,13 @@ The fields here are the following:
 
  WP-Invoice automatically calculates the tax, depending on the tax settings (before or after discount, described under “Tax Handling” on the Main Settings tab documentation) and updates the relevant information display. Here are the fields completed and the tax calculated:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-3.04.54-PM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-3.04.54-PM.png)
 
 ## Deleting Line Items
 
 To delete a line item just click on the red icon on the left of the title field. Poof! Gone.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/deletinganitem.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/deletinganitem.jpg)
 
 * * *
 
@@ -76,17 +74,17 @@ To delete a line item just click on the red icon on the left of the title field.
 
 If we have created Predefined Line Items via the WP-Invoice Settings [Predefined Line Items tab](../tutorials/wp-invoice/wp-invoice-settings-predefined-line-items) and we want to use them in our invoice, we can select them from the Invoice Line Items area. These items will appear normally on the list and you can still edit their name, description, quantity and price. To add a predefined line item to our invoice we click on the “Insert a predefined line item” drop-down, which is located between the “Add Line” and “Add Discount” buttons.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/predefineddropdown.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/predefineddropdown.jpg)
 
 **Note:** The “Insert a predefined line item” drop-down will only appear if we have set predefined line items.
 
 What we see next is a list of all the predefined line items we have set, as follows:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/predefineditemlist.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/predefineditemlist.jpg)
 
 Now we just have to click on the predefined line item of our choice and if we want more than one, repeat. The items will appear normally on our list, ready to be edited:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-12.42.51-PM.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/Screen-Shot-2011-12-20-at-12.42.51-PM.png)
 
 * * *
 
@@ -94,7 +92,7 @@ Now we just have to click on the predefined line item of our choice and if we wa
 
 Underneath the Line Items section, there is the Payment Settings section, where you can set the default payment method and other payment options **for this particular invoice**. The default options here will depend on the ones we have set on [the Payments tab](../tutorials/wp-invoice/wp-invoice-settings-payment) under WP-Invoice settings. As every client is different and needs to be treated specially though, you can still change these settings for the invoice you’re working on. Here is the Payment Settings area:
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/2015/06/0826ee61-payment-settings-single-page.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2015/06/0826ee61-payment-settings-single-page.png)
 
 Here we see the following fields:
 
@@ -102,7 +100,7 @@ Here we see the following fields:
 *   **Client can change payment method:** This checkbox enables the **Accepted Payment area** that you see on the screenshot above. If checked, we can give our client more payment options, selectable on the Accepted Payments area.
 *   **Toggle Advanced Payment Options:** By clicking this, the payment gateway settings fields that we can find in the [payment settings tab](../tutorials/wp-invoice/wp-invoice-settings-payment) will appear here as well to change at will. Note that **the default settings will not change**. A field to change the currency for this invoice will appear too.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/notification.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/notification.png)
 
 * * *
 

@@ -12,16 +12,7 @@ Sets the default currency you will use in your invoices. Default value is U.S. D
 
 ## Default Payment Method
 
-Here we choose the default payment method we want to use for invoice payments. Here is the list of available payments gateways:
-
-* MerchantPlus.com and other Authorize.net Gateways
-* PayPal
-* Stripe
-* 2Checkout
-* Interkassa (Eastern Europe)
-* PayPal Payments Pro (Add-on)
-* USAePay (Add-on)
-* Mijireh Checkout (Add-on) Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
+Here we choose the default payment method we want to use for invoice payments. 
 
 ## Client can change payment method
 
@@ -33,14 +24,14 @@ If set to yes, the client will be able to choose from the enabled payment method
 
 Choose which payment getaways you want to set up on your site.
 
-*   **MerchantPlus.com and other Authorize.net Gateways:** If checked, the client will be able to pay with credit cards. 
-*   **PayPal:** If checked, the client will be able to pay with PayPal. 
+*   **MerchantPlus.com and other Authorize.net Gateways:** See how to set up [here](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways).
+*   **PayPal:** See how to set up [here](https://github.com/wp-invoice/wp-invoice/wiki/PayPal).
 *   **Stripe**
 *   **InterKassa**
 *   **2Checkout**
-*   **PayPal Pro**
-*   **USA ePay**
-*   **Mijireh Checkout** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/)
+*   **[PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
+*   **[USA ePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
+*   **[Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/)
 
 * * *
 

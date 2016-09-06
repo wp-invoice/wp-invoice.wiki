@@ -82,4 +82,4 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 * Export/Import Invoices. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
 * Sales Visualization. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
 * Option to sign invoices. [Signature Add-on.](https://github.com/wp-invoice/wp-invoice-electronic-signature/wiki)
-* Additional payment gateways. (PayPal Pro, USAePay, [Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki) add-ons.)
+* Additional payment gateways. ([PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki), [USAePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki), [Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki) add-ons.)

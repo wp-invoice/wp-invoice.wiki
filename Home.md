@@ -6,7 +6,7 @@
 
 Adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
 
-How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill using a credit card or PayPal account, and you are immediately notified.
+How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.
 ***
 ### Available Payment Gateways
 
@@ -75,11 +75,11 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 * Invoice notification, reminder and receipt templates.
 
 ###Paid features
-* Download PDF (PDF add-on)
-* Create checkout forms (Single Page Checkout add-on)
-* Send Quotes (Quotes add-on)
-* Manage your business locations (Business Location add-on)
-* Export/Import Invoices (Power Tools Add-on).
-* Sales Visualization (Power Tools Add-on).
-* Option to sign invoices (Signature Add-on)
-* Additional payment gateways (PayPal Pro, USAePay, Mijireh Checkout add-ons)
+* Download PDF. [PDF add-on.](https://github.com/wp-invoice/wp-invoice-pdf/wiki)
+* Create checkout forms. [Single Page Checkout add-on.](https://github.com/wp-invoice/wp-invoice-spc/wiki)
+* Send Quotes. [Quotes add-on.](https://github.com/wp-invoice/wp-invoice-quotes/wiki)
+* Manage your business locations. [Business Location add-on.](https://github.com/wp-invoice/wp-invoice-business-locations/wiki)
+* Export/Import Invoices. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
+* Sales Visualization. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
+* Option to sign invoices. [Signature Add-on.](https://github.com/wp-invoice/wp-invoice-electronic-signature/wiki)
+* Additional payment gateways. (PayPal Pro, USAePay, [Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki) add-ons.)

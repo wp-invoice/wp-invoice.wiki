@@ -10,6 +10,15 @@ How it works: you create an invoice from your WordPress installation’s admin s
 ***
 ### Available Payment Gateways
 
+*   **[MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)**.
+*   **[PayPal.](https://github.com/wp-invoice/wp-invoice/wiki/PayPal)** 
+*   **Stripe**
+*   **InterKassa**
+*   **2Checkout**
+*   **[PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki)**
+*   **[USA ePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki)**
+*   **[Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
+
 * Authorize.net
 * PayPal
 * Stripe

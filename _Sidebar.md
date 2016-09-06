@@ -15,6 +15,11 @@
 * [[E-Mail Templates tab]] 
 * [[Line Items Tab]]
 
+###The Invoicing Process
+* [[Billing with WP-Invoice]]
+* [[Editing an Invoice]]
+* [[Creating an Invoice]]
+
 ###Payment Gateway's Settings
 * [[PayPal]]
 * [[MerchantPlus.com and Other Authorize.net Gateways]]

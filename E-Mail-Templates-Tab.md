@@ -1,4 +1,4 @@
-Here you can create, edit and delete email templates that will be used for various manual and automatic notifications. WP-Invoice automatically creates the most common templates for you, you only need to edit them so they suit your needs better.
+Here you can create, edit and delete email templates that will be used for various manual notifications. WP-Invoice automatically creates the most common templates for you, you only need to edit them so they suit your needs better.
 
 * * *
 

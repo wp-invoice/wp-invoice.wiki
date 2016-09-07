@@ -13,6 +13,7 @@ When you click on one of these links, an area with fields to let you control the
 *   **Receive Payment:** If selected, a payment will credited to the invoice and the client’s total due will decrease.
 *   **Add Charge:** It will add a charge to the invoice, **as a line item**. A charge can have a tax applied, a Charge Tax field will appear on the form if selected. Note that a charge is not a product or service.
 *   **Administrative Adjustment:** An positive or negative adjustment to the invoice. Positive values entered in Event Amount will credit the invoice while negatives will add a charge.
+*   **Refund:** Put the amount you want to refund your client. Be advised invoice from your site won't be synchronized with invoice on your payment gateway account. So you will need to do refund there also.
 
 Depending on the event you choose, different fields will appear underneath the Event Type drop-down:
 

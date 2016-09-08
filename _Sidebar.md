@@ -30,3 +30,4 @@
 * [[Paypal username and Sandbox error]]
 * [[Quotes response form do not appear]]
 * [[Just [wp-invoice] shortcode on the page]]
+* [[Global or specific payment settings]]

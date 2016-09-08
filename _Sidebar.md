@@ -32,3 +32,4 @@
 * [[Just [wp-invoice] shortcode on the page]]
 * [[Global or specific payment settings]]
 * [[PayPal. How to receive IPN callback?]]
+* [[PayPal. Partial payment. Reporting that Invoice already paid.]] 

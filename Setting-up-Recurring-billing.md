@@ -22,8 +22,14 @@ As was mentioned **WP-Invoice** plugin listens to payment services for payment n
 
 *   Authorize.net - Silent Post
 *   PayPal - Instant Payment Notifications
-*   2Checkout 
+*   2Checkout  - URL/INS URL
 *   Stripe - Webhook URL
+
+###These payment gateways do not support Recurring Billing
+*   InterKassa
+*   Mijireh Checkout
+*   PayPal Pro
+*   USA ePay
 
 ### Why it is impossible to use multiple Payment Methods for Recurring Billing
 

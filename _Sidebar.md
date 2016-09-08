@@ -33,3 +33,4 @@
 * [[Global or specific payment settings]]
 * [[PayPal. Invoice is not updated with paid status.]]
 * [[PayPal. Partial payment. Reporting that Invoice already paid.]] 
+* [[Page not found (404 error) when trying to view invoice.]]

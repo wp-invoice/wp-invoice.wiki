@@ -29,3 +29,4 @@
 * [[Plugin throws 404 403 500 error after Save Setting]]
 * [[Paypal username and Sandbox error]]
 * [[Quotes response form do not appear]]
+* [[Just [wp-invoice] shortcode on the page]]

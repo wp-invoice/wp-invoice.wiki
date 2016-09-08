@@ -27,7 +27,8 @@
 
 ###FAQ
 * [[Plugin throws 404 403 500 error after Save Setting]]
-* [[Paypal username and Sandbox error]]
+* [[PayPal username and Sandbox error]]
 * [[Quotes response form do not appear]]
 * [[Just [wp-invoice] shortcode on the page]]
 * [[Global or specific payment settings]]
+* [[PayPal. How to receive IPN callback?]]

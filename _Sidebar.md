@@ -19,6 +19,7 @@
 * [[Creating an Invoice]]
 * [[Editing an Invoice]]
 * [[Billing with WP-Invoice]]
+* [[Setting up Recurring billing]]
 
 ###Payment Gateway's Settings
 * [[PayPal]]

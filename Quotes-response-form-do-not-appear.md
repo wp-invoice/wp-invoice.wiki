@@ -9,5 +9,3 @@ So, to get responses on quote page use this standard wordpress function:
 [http://codex.wordpress.org/Function_Reference/wp_list_comments](http://codex.wordpress.org/Function_Reference/wp_list_comments)
 
 Actually, these function usually used for regular wordpress post types. You can find code examples in default themes ‘Twenty Ten’ and ‘Twenty Eleven’.
-
-For more information: <font color="#0088cc">https://www.usabilitydynamics.com/product/wp-invoice-quotes</font>

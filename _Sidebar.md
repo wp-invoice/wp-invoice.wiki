@@ -26,3 +26,4 @@
 * [[MerchantPlus.com and Other Authorize.net Gateways]]
 
 ###FAQ
+* [[Plugin throws 404 403 500 error after Save Setting]]

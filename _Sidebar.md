@@ -31,5 +31,5 @@
 * [[Quotes response form do not appear]]
 * [[Just [wp-invoice] shortcode on the page]]
 * [[Global or specific payment settings]]
-* [[PayPal. How to receive IPN callback?]]
+* [[PayPal. Invoice is not updated with paid status.]]
 * [[PayPal. Partial payment. Reporting that Invoice already paid.]] 

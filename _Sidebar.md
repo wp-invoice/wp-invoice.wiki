@@ -22,7 +22,7 @@
 * [[Setting up Recurring billing]]
 
 ###Payment Gateway's Settings
-* [[PayPal]]
+* [[PayPal payment settings]]
 * [[MerchantPlus.com and Other Authorize.net Gateways]]
 
 ###FAQ

@@ -12,7 +12,7 @@ The next step is creating the recurring invoice. Create new invoice by clicking 
 
 **﻿﻿Now we have newly created invoice with default options set.﻿﻿Set﻿some title since it is required.﻿ Then find **Publish** metabox﻿(top right corner) and check there a checkbox labeled as **Recurring Bill.** ﻿New settings will appearbelow﻿:
 
-![](https://i.embed.ly/1/image?url=http%3A%2F%2Fcontent.screencast.com%2Fusers%2FAntonKorotkov%2Ffolders%2FJing%2Fmedia%2Fc6d3d571-3731-41c5-a219-d1e0d9629580%2F2013-09-10_1538.png&key=afea23f29e5a4f63bd166897e3dc72df)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/09/invoice-recurring.png)
 
 As you can see each payment service has it's own Recurring/Subscription settings. This is because each service provides different options. Configure one/all recurring options and select which one you want to use for current invoice below in **Payment Settings** metabox (Default Payment Option).
 
@@ -22,7 +22,7 @@ As was mentioned **WP-Invoice** plugin listens to payment services for payment n
 
 *   Authorize.net - Silent Post
 *   PayPal - Instant Payment Notifications
-*   Google Wallet - API callback URL
+*   2Checkout 
 *   Stripe - Webhook URL
 
 ### Why it is impossible to use multiple Payment Methods for Recurring Billing

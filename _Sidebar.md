@@ -35,4 +35,4 @@
 * [[PayPal. Partial payment. Reporting that Invoice already paid.]] 
 * [[Page not found (404 error) when trying to view invoice.]]
 * [[Empty/Blank Invoice page or just [wp-invoice] instead of invoice.]]
-* [[ERR_TOO_MANY_REDIRECTS on single invoice page]]
+* [[Redirection Loop on single invoice page]]

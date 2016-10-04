@@ -55,6 +55,7 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 
 ### Other Features
 
+* Manage your business locations. [Business Location free add-on.](https://github.com/wp-invoice/wp-invoice-business-locations/wiki)
 * [WP-CRM](https://github.com/wp-crm/wp-crm/wiki) Plugin's Integration.
 * Partial Payments with minimum amount.
 * Receipt Page with Invoice Log.
@@ -78,7 +79,6 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 * Download PDF. [PDF add-on.](https://github.com/wp-invoice/wp-invoice-pdf/wiki)
 * Create checkout forms. [Single Page Checkout add-on.](https://github.com/wp-invoice/wp-invoice-spc/wiki)
 * Send Quotes. [Quotes add-on.](https://github.com/wp-invoice/wp-invoice-quotes/wiki)
-* Manage your business locations. [Business Location add-on.](https://github.com/wp-invoice/wp-invoice-business-locations/wiki)
 * Export/Import Invoices. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
 * Sales Visualization. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
 * Option to sign invoices. [Signature Add-on.](https://github.com/wp-invoice/wp-invoice-electronic-signature/wiki)

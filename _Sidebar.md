@@ -32,7 +32,7 @@
 * [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-%5Bwp-invoice%5D-shortcode-on-the-page)
 * [Global or specific payment settings](Global-or-specific-invoice-payment-settings-in-WP-Invoice-plugin)
 * [PayPal. Invoice is not updated with paid status.](PayPal.-Invoice-is-not-updated-with-paid-status-in-WP-Invoice-pligin.)
-* [PayPal. Partial payment. Reporting that Invoice already paid.](WP-Invoice-PayPal-Partial-payment.-Reporting-that-Invoice-already-paid.) 
-* [[Page not found (404 error) when trying to view invoice.]]
-* [[Empty/Blank Invoice page or just [wp-invoice] instead of invoice.]]
-* [[Redirection Loop on single invoice page]]
+* [PayPal Partial payment. Reporting that Invoice already paid.](WP-Invoice-PayPal-Partial-payment.-Reporting-that-Invoice-already-paid.) 
+* [Page not found (404 error) when trying to view invoice.](Page-not-found-(404-error)-when-trying-to-view-invoice-in-WP-Invoice-plugin)
+* [Empty/Blank Invoice page or just [wp-invoice] instead of invoice.](Empty-Blank-Invoice-page-or-just-%5Bwp-invoice%5D-instead-of-invoice-in-WP-Invoice-plugin)
+* [Redirection Loop on single invoice page](Redirection-Loop-on-single-invoice-page-in-WP-Invoice-plugin)

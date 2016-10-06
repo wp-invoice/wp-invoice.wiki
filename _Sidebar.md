@@ -3,33 +3,33 @@
 ###Intro
 * [[Home]]
 * [Shortcodes and Widgets](WP-Invoice-Shortcodes-and-Widgets)
-* [[Installing]]
-* [[Translating]]
-* [API](/UsabilityDynamics/wp-invoice/wiki/API)
+* [Installing](Installing-WP-Invoice)
+* Translating](Translating-Wp-Invoice)
+* [API](WP-Invoice-API)
 
 
 ###Get Started
-* [[Main tab]]
-* [[Business Process tab]]
-* [[Payment tab]]
-* [[E-Mail Templates tab]] 
-* [[Line Items Tab]]
+* [Main tab](WP-Invoice-Settings-Main-tab)
+* [Business Process tab](WP-Invoice-Settings-Business-Process-tab)
+* [Payment tab](WP-Invoice-settings-Payment-tab)
+* [E-Mail Templates tab](WP-Invoice-Settings-E-Mail-Templates-Tab) 
+* [Line Items Tab](WP-Invoice-Settings-Line-Items-Tab)
 
 ###The Invoicing Process
-* [[Creating an Invoice]]
-* [[Editing an Invoice]]
-* [[Billing with WP-Invoice]]
-* [[Setting up Recurring billing]]
+* [Creating an Invoice](Creating-an-Invoice-in-WP-Invoice-plugin)
+* [Editing an Invoice](Editing-an-Invoice-in-WP-Invoice-plugin)
+* [Billing with WP-Invoice](Billing-with-WP-Invoice)
+* [Setting up Recurring billing](Setting-up-Recurring-billing-in-WP-Invoice-plugin)
 
 ###Payment Gateway's Settings
-* [[PayPal payment settings]]
-* [[MerchantPlus.com and Other Authorize.net Gateways]]
+* [PayPal payment settings](PayPal-payment-settings-in-WP-Invoice-plugin)
+* [MerchantPlus and Other Authorize Gateways](MerchantPlus-and-Other-Authorize-Gateways-in-WP-Invoice-plugin)
 
 ###FAQ
-* [[Plugin throws 404 403 500 error after Save Setting]]
-* [[PayPal username and Sandbox error]]
-* [[Quotes response form do not appear]]
-* [[Just [wp-invoice] shortcode on the page]]
+* [Plugin throws 404 403 500 error after Save Setting](Plugin-throws-404-403-500-error-after-Save-Setting-in-WP-Invoice-plugin)
+* [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)
+* [Quotes response form do not appear](Quotes-response-form-do-not-appear-in-WP-Invoice-plugin)
+* [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-%5Bwp-invoice%5D-shortcode-on-the-page)
 * [[Global or specific payment settings]]
 * [[PayPal. Invoice is not updated with paid status.]]
 * [[PayPal. Partial payment. Reporting that Invoice already paid.]] 

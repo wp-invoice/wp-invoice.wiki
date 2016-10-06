@@ -4,7 +4,7 @@
 * [[Home]]
 * [Shortcodes and Widgets](WP-Invoice-Shortcodes-and-Widgets)
 * [Installing](Installing-WP-Invoice)
-* Translating](Translating-Wp-Invoice)
+* [Translating](Translating-Wp-Invoice)
 * [API](WP-Invoice-API)
 
 

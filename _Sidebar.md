@@ -20,6 +20,7 @@
 * [Editing an Invoice](Editing-an-Invoice-in-WP-Invoice-plugin)
 * [Billing with WP-Invoice](Billing-with-WP-Invoice)
 * [Setting up Recurring billing](Setting-up-Recurring-billing-in-WP-Invoice-plugin)
+* [Global or specific payment settings](Global-or-specific-invoice-payment-settings-in-WP-Invoice-plugin)
 
 ###Payment Gateway's Settings
 * [PayPal payment settings](PayPal-payment-settings-in-WP-Invoice-plugin)
@@ -30,7 +31,6 @@
 * [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)
 * [Quotes response form do not appear](Quotes-response-form-do-not-appear-in-WP-Invoice-plugin)
 * [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-%5Bwp-invoice%5D-shortcode-on-the-page)
-* [Global or specific payment settings](Global-or-specific-invoice-payment-settings-in-WP-Invoice-plugin)
 * [PayPal. Invoice is not updated with paid status.](PayPal.-Invoice-is-not-updated-with-paid-status-in-WP-Invoice-pligin.)
 * [PayPal Partial payment. Reporting that Invoice already paid.](WP-Invoice-PayPal-Partial-payment.-Reporting-that-Invoice-already-paid.) 
 * [Page not found (404 error) when trying to view invoice.](Page-not-found-(404-error)-when-trying-to-view-invoice-in-WP-Invoice-plugin)

@@ -1,5 +1,3 @@
-## Getting Started with WP-Invoice Settings
-
 This page covers the settings found under the "Main" tab on the WP-Invoice settings page. These include basic and more advanced functionalities like business data, styling settings, tax handling etc.
 
 * * *

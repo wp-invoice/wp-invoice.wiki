@@ -1,5 +1,3 @@
-## Business Process
-
 This page will cover the Business Process tab, under WP-Invoice Settings. Here you can set automatic email notifications, content replacement and invoice display settings.
 
 * * *

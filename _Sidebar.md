@@ -2,7 +2,7 @@
 
 ###Intro
 * [[Home]]
-* [Shortcodes and Widgets](WP-Invoice-Shortcodes-and-Widgets)
+* [Widgets](WP-Invoice-Shortcodes-Widgets)
 * [Installing](Installing-WP-Invoice)
 * [Translating](Translating-Wp-Invoice)
 * [API](WP-Invoice-API)

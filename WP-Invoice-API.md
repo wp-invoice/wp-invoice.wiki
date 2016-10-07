@@ -10,9 +10,9 @@ Extending (http://codex.wordpress.org/XML-RPC_Extending)
 
 There is a single XML-RPC method **`wp.invoice`** which is in fact used as something like NAMESPACE. Three different arguments should be passed during request to this method in following order:
 
-1. [Internal Method Name](/UsabilityDynamics/wp-invoice/wiki/API#internal-methods)
-2. [Credentials](/UsabilityDynamics/wp-invoice/wiki/API#credentials)
-3. [Internal Method Arguments](/UsabilityDynamics/wp-invoice/wiki/API#internal-method-arguments)
+1. Internal Method Name
+2. Credentials
+3. Internal Method Arguments
 
 ***
 

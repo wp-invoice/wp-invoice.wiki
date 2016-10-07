@@ -3,4 +3,4 @@ You can insert following shortcodes directly into the content of some page or in
 * `[wp-invoice-lookup]` Does the same as Invoice Lookup widget.
 * `[wp-invoice-history]` Does the same as Invoice History widget.
 
-See [https://github.com/wp-invoice/wp-invoice/wiki/WP-Invoice-Widgets](Widgets documentation).
+See [Widgets documentation](https://github.com/wp-invoice/wp-invoice/wiki/WP-Invoice-Widgets).

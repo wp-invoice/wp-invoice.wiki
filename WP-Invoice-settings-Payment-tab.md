@@ -4,23 +4,23 @@ Here you will find the settings that will define how the various payment methods
 
 ![](//storage.googleapis.com/media.usabilitydynamics.com/2011/12/a72e0348-invoice-settings.png)
 
-## Default Currency
+### Default Currency
 
 Sets the default currency you will use in your invoices. Default value is U.S. Dollars.
 
 * * *
 
-## Default Payment Method
+### Default Payment Method
 
 Here we choose the default payment method we want to use for invoice payments. 
 
-## Client can change payment method
+### Client can change payment method
 
 If set to yes, the client will be able to choose from the enabled payment methods. If set to no, the client will have the option to pay with the Default Payment Method only (described above).
 
 * * *
 
-## Payment Gateways
+### Payment Gateways
 
 Choose which payment getaways you want to set up on your site.
 
@@ -35,6 +35,6 @@ Choose which payment getaways you want to set up on your site.
 
 * * *
 
-## Manual Payment Information
+### Manual Payment Information
 
 If you don’t want to use payment gateways but offline payments, or if an invoice has no payment gateways enabled, the text in this field will appear as a message to the customer, offering guidance on how to pay you. Write a short text with your bank account number or any other way you want to accept the offline payment.

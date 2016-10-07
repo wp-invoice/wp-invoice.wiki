@@ -1,4 +1,4 @@
-# Welcome to the WP-Invoice wiki!
+Welcome to the WP-Invoice wiki!
 
 ***
 

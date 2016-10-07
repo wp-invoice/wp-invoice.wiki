@@ -2,15 +2,15 @@ You can insert following shortcodes directly into the content of some page or in
 
 ### Invoice Lookup
 Does the same as Invoice Lookup widget.
-```
-[wp-invoice-lookup]
-```
+
+`[wp-invoice-lookup]`
+
 
 ### Invoice History
 Does the same as Invoice History widget.
-```
-[wp-invoice-history]
-``` 
+
+`[wp-invoice-history]`
+
 
 
 See [widgets documentation](https://github.com/wp-invoice/wp-invoice/wiki/WP-Invoice-Widgets).

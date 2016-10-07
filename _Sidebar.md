@@ -27,6 +27,7 @@
 * [MerchantPlus and Other Authorize Gateways](MerchantPlus-and-Other-Authorize-Gateways-in-WP-Invoice-plugin)
 
 ###FAQ
+* [How to create custom template for invoice page?](How-to-create-custom-template-for-invoice-page-in-WP-Invoice-plugin%3F)
 * [Plugin throws 404 403 500 error after Save Setting](Plugin-throws-404-403-500-error-after-Save-Setting-in-WP-Invoice-plugin)
 * [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)
 * [Quotes response form do not appear](Quotes-response-form-do-not-appear-in-WP-Invoice-plugin)

@@ -55,8 +55,8 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 
 ### Other Features
 
-* Manage your business locations. [Business Location free add-on.](https://github.com/wp-invoice/wp-invoice-business-locations/wiki)
-* [WP-CRM](https://github.com/wp-crm/wp-crm/wiki) Plugin's Integration.
+* Manage your business locations. [Business Location free add-on.](https://www.usabilitydynamics.com/product/wp-invoice-business-locations)
+* [WP-CRM](https://www.usabilitydynamics.com/product/wp-crm) Plugin's Integration.
 * Partial Payments with minimum amount.
 * Receipt Page with Invoice Log.
 * Pre-defined Line Items.
@@ -76,10 +76,10 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 * Invoice notification, reminder and receipt templates.
 
 ###Paid features
-* Download PDF. [PDF add-on.](https://github.com/wp-invoice/wp-invoice-pdf/wiki)
-* Create checkout forms. [Single Page Checkout add-on.](https://github.com/wp-invoice/wp-invoice-spc/wiki)
-* Send Quotes. [Quotes add-on.](https://github.com/wp-invoice/wp-invoice-quotes/wiki)
-* Export/Import Invoices. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
-* Sales Visualization. [Power Tools Add-on.](https://github.com/wp-invoice/wp-invoice-power-tools/wiki)
-* Option to sign invoices. [Signature Add-on.](https://github.com/wp-invoice/wp-invoice-electronic-signature/wiki)
-* Additional payment gateways. ([PayPal Pro](https://github.com/wp-invoice/wp-invoice-paypal-pro/wiki), [USAePay](https://github.com/wp-invoice/wp-invoice-usa-epay/wiki), [Mijireh Checkout](https://github.com/wp-invoice/wp-invoice-mijireh-checkout/wiki) add-ons.)
+* Download PDF. [PDF add-on.](https://www.usabilitydynamics.com/product/wp-invoice-pdf)
+* Create checkout forms. [Single Page Checkout add-on.](https://www.usabilitydynamics.com/product/wp-invoice-single-page-checkout)
+* Send Quotes. [Quotes add-on.](https://www.usabilitydynamics.com/product/wp-invoice-quotes)
+* Export/Import Invoices. [Power Tools Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-power-tools)
+* Sales Visualization. [Power Tools Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-power-tools)
+* Option to sign invoices. [Signature Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-electronic-signature)
+* Additional payment gateways. ([PayPal Pro](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro), [USAePay](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay), [Mijireh Checkout](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) add-ons.)

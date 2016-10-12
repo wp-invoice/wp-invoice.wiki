@@ -7,6 +7,7 @@
 * [Shortcodes](WP-Invoice-Shortcodes)
 * [Translating](Translating-Wp-Invoice)
 * [API](WP-Invoice-API)
+* [[Installing WP Invoice Add ons]]
 
 
 ###Get Started

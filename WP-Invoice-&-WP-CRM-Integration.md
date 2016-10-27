@@ -14,12 +14,7 @@ As shown in the Screenshot there are three option boxes: Message Header, Message
 
 Trigger Actions- This box is the most important for WP-Invoice & WP-CRM integration. The three options that are outlined are triggers for WP-Invoice plug-in. If you are a busybody and do not have time to track all the paid invoices, by choosing WPI Invoice Paid (Notify Administrator) or (Notify Creator) checkbox you will automatically receive an e-mail letting you know that your client made the payment. Also, when a client pays his/her Invoice, they can receive receipts in the e-mail automatically. 
 
-Trigger Actions are not just for WP-Invoice, you can choose any actioon from the list below to automate your Notifications:
 
-![Examples of WP-CRM "Trigger Actions" ](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-26_1822.png)
-
-Please note that the difference between WP-CRM Notifictions and WP-Invoice are that when you create a Notification in WP-CRM and choose Trigger Action, the e-mail will go out according to chosen Action. When you create an e-mail template in WP-Invoice you can add them to newly created Invoices: Once you create a new Invoice and Save it, you will have an option to send out an E-Mail with default/custom template and you can pick it in the Template Field shown below: 
-![WP-Invoice E-Mail Notification ](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-26_1833.png)
 
 ![Examples of Expanded WP-CRM & WP-Invoice Integration ](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-26_1731.png)
 

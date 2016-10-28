@@ -23,6 +23,7 @@
 * [Billing with WP-Invoice](Billing-with-WP-Invoice)
 * [Setting up Recurring billing](Setting-up-Recurring-billing-in-WP-Invoice-plugin)
 * [Global or specific payment settings](Global-or-specific-invoice-payment-settings-in-WP-Invoice-plugin)
+* [WP-Invoice and WP-CRM integration](WP-Invoice-and-WP-CRM-integration-in-WP-Invoice-plugin)
 
 ###Payment Gateway's Settings
 * [PayPal payment settings](PayPal-payment-settings-in-WP-Invoice-plugin)

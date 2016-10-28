@@ -7,21 +7,15 @@ WP-CRM/Settings/Notifications - In this tab you can create (or use default ones 
 As shown in the Screenshot there are three option boxes: Message Header, Message and Trigger Actions. 
 
 ### 1. Message Header:
+This is where you insert the basic e-mail information suck as the "Subject" of your e-mail, the recipient, sender and you can modify the "Reply To" field, so if you do not want your client to reply to your "Real Estate Agent" instead of you, this is where you can change the information. 
 
- This is where you insert the basic e-mail information suck as the "Subject" of your e-mail, the recipient, sender and you can modify the "Reply To" field, so if you do not want your client to reply to your "Real Estate Agent" instead of you, this is where you can change the information. 
+### 2. Message:  
+This is where your body of the message goes. You can type in your own custom notification, use default ones and use shortcodes to simplify the process. 
 
-### Message: This is where your body of the message goes. You can type in your own custom notification, use default ones and use shortcodes to simplify the process. 
+### 3.Trigger Actions:  
+This box is the most important for WP-Invoice & WP-CRM integration. The three options that are outlined are triggers for WP-Invoice plug-in. If you are a busybody and do not have time to track all the paid invoices, by choosing WPI Invoice Paid (Notify Administrator) or (Notify Creator) checkbox you will automatically receive an e-mail letting you know that your client made the payment. Also, when a client pays his/her Invoice, they can receive receipts in the e-mail automatically. 
 
-Trigger Actions- This box is the most important for WP-Invoice & WP-CRM integration. The three options that are outlined are triggers for WP-Invoice plug-in. If you are a busybody and do not have time to track all the paid invoices, by choosing WPI Invoice Paid (Notify Administrator) or (Notify Creator) checkbox you will automatically receive an e-mail letting you know that your client made the payment. Also, when a client pays his/her Invoice, they can receive receipts in the e-mail automatically. 
-
-
-
-![Examples of Expanded WP-CRM & WP-Invoice Integration ](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-26_1731.png)
-
-
-
-![WP-Invoice E-Mail Template Examples](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-26_1751.png)
-
+![Screenshot of Examples:](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-28_1522.png)
 
 
 

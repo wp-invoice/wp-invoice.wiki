@@ -37,8 +37,6 @@ After you save the invoice or quote, You will see some more options on the Publi
 *   **Enter Payment:** This will allow you to manually enter a payment (if you have received an offline payment, or for whatever reason you can think of). For more information, take a look at the “**Entering Manual Payments**” section below.
 *   **Send Notification:** This will allow you to manually send a notification to the client that his invoice is ready to be paid. More details on the “**Notifications**” section below.
 
-* * *
-
 ## Invoice Status and History
 
 After you create a new invoice and save it for the first time, an area will appear right above the Invoice Description (title) field, where a log of all the changes applied to the invoice will appear like so:

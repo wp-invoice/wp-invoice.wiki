@@ -2,7 +2,7 @@ WP-INvoice adds robust billing and invoicing functionality to your WordPress sit
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.
 
-***
+---
 
 ### Advanced Billing and Invoicing all within the familiar WordPress control panel.
 
@@ -10,19 +10,19 @@ How it works: you create an invoice from your WordPress installation’s admin s
 
 ### Custom Secure Invoicing
 
-*   Send notifications to customers with a secured link back to the web invoice.
-*   Reminders and customizable invoice and receipt templates
-*   Make the payment entry, refunds, and administrative adjustments.
+* Send notifications to customers with a secured link back to the web invoice.
+* Reminders and customizable invoice and receipt templates
+* Make the payment entry, refunds, and administrative adjustments.
 
 ### Multiple Payment Channels
 
-*   Enable or limit clients to choose between different payment gateways for payments and set up a different payment option for each invoice.
+* Enable or limit clients to choose between different payment gateways for payments and set up a different payment option for each invoice.
 
 ### Much more than an Invoicing plugin
 
-*   WP-Invoice offers you the flexibility of a smooth functioning user interface which is capable of invoice filtering, searching, invoice archiving.
-*   Organize and filter your client data as you want, and never miss another invoice again.
-*   Just add clients and let WordPress do the invoicing for you!
+* WP-Invoice offers you the flexibility of a smooth functioning user interface which is capable of invoice filtering, searching, invoice archiving.
+* Organize and filter your client data as you want, and never miss another invoice again.
+* Just add clients and let WordPress do the invoicing for you!
 
 ### Other Features
 
@@ -46,7 +46,7 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Customize invoice notification email per invoice.
 * Invoice notification, reminder and receipt templates.
 
-### Extensions
+### Add-Ons
 There are many extensions and advanced functionality available using our add-ons.
 
 * Download PDF. [PDF add-on.](https://www.usabilitydynamics.com/product/wp-invoice-pdf)
@@ -66,4 +66,4 @@ There are many extensions and advanced functionality available using our add-ons
 * [Mijireh Checkout (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) -
  Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
-Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browser available add-ons.
+Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browse and download add-ons.

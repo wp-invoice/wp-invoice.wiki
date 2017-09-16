@@ -5,7 +5,6 @@
 * [Installing](Installing-WP-Invoice)
 * [Widgets](WP-Invoice-Widgets)
 * [Shortcodes](WP-Invoice-Shortcodes)
-* [Installing Add ons](Installing-WP-Invoice-Add-ons)
 
 ### Get Started
 * [Unified Client Dashboard](Unified-Client-Dashboard)
@@ -23,11 +22,12 @@
 * [Global or specific payment settings](Global-or-specific-invoice-payment-settings-in-WP-Invoice-plugin)
 * [WP-Invoice and WP-CRM integration](WP-Invoice-and-WP-CRM-integration-in-WP-Invoice-plugin)
 
-### Payment Gateway's Settings
+### Payment Gateway Settings
 * [PayPal payment settings](PayPal-payment-settings-in-WP-Invoice-plugin)
 * [MerchantPlus and Other Authorize Gateways](MerchantPlus-and-Other-Authorize-Gateways-in-WP-Invoice-plugin)
 
 ### Extending
+* [Installing Add ons](Installing-WP-Invoice-Add-ons)
 * [Translating](Translating-Wp-Invoice)
 * [API](WP-Invoice-API)
 

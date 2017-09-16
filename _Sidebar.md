@@ -5,12 +5,10 @@
 * [Installing](Installing-WP-Invoice)
 * [Widgets](WP-Invoice-Widgets)
 * [Shortcodes](WP-Invoice-Shortcodes)
-* [Translating](Translating-Wp-Invoice)
-* [API](WP-Invoice-API)
 * [Installing Add ons](Installing-WP-Invoice-Add-ons)
 
-
 ### Get Started
+* [Unified Client Dashboard](Unified-Client-Dashboard)
 * [Main tab](WP-Invoice-Settings-Main-tab)
 * [Business Process tab](WP-Invoice-Settings-Business-Process-tab)
 * [Payment tab](WP-Invoice-settings-Payment-tab)
@@ -29,13 +27,17 @@
 * [PayPal payment settings](PayPal-payment-settings-in-WP-Invoice-plugin)
 * [MerchantPlus and Other Authorize Gateways](MerchantPlus-and-Other-Authorize-Gateways-in-WP-Invoice-plugin)
 
+### Extending
+* [Translating](Translating-Wp-Invoice)
+* [API](WP-Invoice-API)
+
 ### FAQ
 * [How to create custom template for invoice page?](How-to-create-custom-template-for-invoice-page-in-WP-Invoice-plugin%3F)
 * [Plugin throws 404 403 500 error after Save Setting](Plugin-throws-404-403-500-error-after-Save-Setting-in-WP-Invoice-plugin)
 * [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)
 * [Quotes response form do not appear](Quotes-response-form-do-not-appear-in-WP-Invoice-plugin)
 * [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-%5Bwp-invoice%5D-shortcode-on-the-page)
-* [PayPal. Invoice is not updated with paid status.](PayPal.-Invoice-is-not-updated-with-paid-status-in-WP-Invoice-plugin.)
+* [Invoice is not updated with paid status when using PayPal.](PayPal.-Invoice-is-not-updated-with-paid-status-in-WP-Invoice-plugin.)
 * [PayPal Partial payment. Reporting that Invoice already paid.](WP-Invoice-PayPal-Partial-payment.-Reporting-that-Invoice-already-paid.) 
 * [Page not found (404 error) when trying to view invoice.](Page-not-found-(404-error)-when-trying-to-view-invoice-in-WP-Invoice-plugin)
 * [Empty/Blank Invoice page or just [wp-invoice] instead of invoice.](Empty-Blank-Invoice-page-or-just-%5Bwp-invoice%5D-instead-of-invoice-in-WP-Invoice-plugin)

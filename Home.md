@@ -1,17 +1,8 @@
 WP-INvoice adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.
-***
-### Available Payment Gateways
 
-*   **[MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)**
-*   **[PayPal.](https://github.com/wp-invoice/wp-invoice/wiki/PayPal)** 
-*   **Stripe**
-*   **InterKassa (Eastern Europe)**
-*   **2Checkout**
-*   **[PayPal Pro (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)**
-*   **[USA ePay (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)**
-*   **[Mijireh Checkout (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout)** Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
+***
 
 ### Advanced Billing and Invoicing all within the familiar WordPress control panel.
 
@@ -55,7 +46,9 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Customize invoice notification email per invoice.
 * Invoice notification, reminder and receipt templates.
 
-###Paid features
+### Extensions
+There are many extensions and advanced functionality available using our add-ons.
+
 * Download PDF. [PDF add-on.](https://www.usabilitydynamics.com/product/wp-invoice-pdf)
 * Create checkout forms. [Single Page Checkout add-on.](https://www.usabilitydynamics.com/product/wp-invoice-single-page-checkout)
 * Send Quotes. [Quotes add-on.](https://www.usabilitydynamics.com/product/wp-invoice-quotes)
@@ -63,3 +56,14 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * Sales Visualization. [Power Tools Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-power-tools)
 * Option to sign invoices. [Signature Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-electronic-signature)
 * Additional payment gateways. ([PayPal Pro](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro), [USAePay](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay), [Mijireh Checkout](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) add-ons.)
+* [MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)
+* [PayPal.](https://github.com/wp-invoice/wp-invoice/wiki/PayPal) 
+* Stripe
+* InterKassa (Eastern Europe)
+* 2Checkout
+* [PayPal Pro (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)
+* [USA ePay (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)
+* [Mijireh Checkout (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) -
+ Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
+
+Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browser available add-ons.

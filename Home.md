@@ -1,10 +1,4 @@
-### Welcome to the WP-Invoice wiki!
-
-***
-
-### Billing & Invoicing Plugin for WordPress  - [View how it works.](https://player.vimeo.com/video/27887971?title=0&amp;byline=0&amp;portrait=0)
-
-Adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
+WP-INvoice adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.
 ***
@@ -23,29 +17,15 @@ How it works: you create an invoice from your WordPress installation’s admin s
 
 ![Advanced Billing and Invoicing all within the familiar WordPress control panel.](https://storage.googleapis.com/media.usabilitydynamics.com/2008/12/wpi-overview-hero-splash.jpg "Advanced Billing and Invoicing all within the familiar WordPress control panel.")
 
-### Unified Page Template and Client Dashboard
-
-Since WP-Invoice  4.1.0 there are two new options in Business Process tab. 
-
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/66627143-business-process-tab.jpg)
-
-Unified Page template gives you ability to have good looking invoice in any theme. 
-
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/b96a4fad-unified-page-template2.jpg)
-
-And Client Dashboard shows list of all invoices for particular logged in user. Also Client Dashboard available for not logged in user, but with particular link.
-
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/f7e6be3f-client-dashboard.jpg)
-
 ### Custom Secure Invoicing
 
 *   Send notifications to customers with a secured link back to the web invoice.
 *   Reminders and customizable invoice and receipt templates
-*   Make the payment entry, refunds  and administrative adjustments.
+*   Make the payment entry, refunds, and administrative adjustments.
 
 ### Multiple Payment Channels
 
-*   Enable or limit clients to choose between different payment gateways for payments and setup a different payment option for each invoice.
+*   Enable or limit clients to choose between different payment gateways for payments and set up a different payment option for each invoice.
 
 ### Much more than an Invoicing plugin
 
@@ -57,7 +37,7 @@ And Client Dashboard shows list of all invoices for particular logged in user. A
 
 * Manage your business locations. [Business Location free add-on.](https://www.usabilitydynamics.com/product/wp-invoice-business-locations)
 * [WP-CRM](https://www.usabilitydynamics.com/product/wp-crm) Plugin's Integration.
-* Partial Payments with minimum amount.
+* Partial Payments with a minimum amount.
 * Receipt Page with Invoice Log.
 * Pre-defined Line Items.
 * Discount Line Items.

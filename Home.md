@@ -67,3 +67,4 @@ There are many extensions and advanced functionality available using our add-ons
  Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
 Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browse and download add-ons.
+

@@ -36,7 +36,7 @@
 * [Plugin throws 404 403 500 error after Save Setting](Plugin-throws-404-403-500-error-after-Save-Setting-in-WP-Invoice-plugin)
 * [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)
 * [Quotes response form do not appear](Quotes-response-form-do-not-appear-in-WP-Invoice-plugin)
-* [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-%5Bwp-invoice%5D-shortcode-on-the-page)
+* [Just [wp-invoice] shortcode on the page](WP-Invoice-plugin-Just-shortcode-on-the-page)
 * [Invoice is not updated with paid status when using PayPal.](PayPal.-Invoice-is-not-updated-with-paid-status-in-WP-Invoice-plugin.)
 * [PayPal Partial payment. Reporting that Invoice already paid.](WP-Invoice-PayPal-Partial-payment.-Reporting-that-Invoice-already-paid.) 
 * [Page not found (404 error) when trying to view invoice.](Page-not-found-(404-error)-when-trying-to-view-invoice-in-WP-Invoice-plugin)

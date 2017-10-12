@@ -8,4 +8,4 @@ Unified Page template gives you the ability to have a good looking invoice in an
 
 And Client Dashboard shows a list of all invoices for particular logged in user. Also Client Dashboard available for not logged in user, but with the particular link.
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/f7e6be3f-client-dashboard.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/f7e6be3f-client-dashboard.jpg) 

@@ -8,3 +8,6 @@ First of all check following things:
 
 4) And contact your host provider. 
 It can be that they do not allow get parameters to be paste.
+
+
+

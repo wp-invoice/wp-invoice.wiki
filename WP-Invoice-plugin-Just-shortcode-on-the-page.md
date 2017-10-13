@@ -7,3 +7,4 @@ So if you included shortcode [wp-invoice] in the content of the page, users will
 When you will send particular invoice to someone from your site, they will see their invoice page you set up.
 
 You can use another method how to insert invoice to the page so you won't need shortcode at all.
+

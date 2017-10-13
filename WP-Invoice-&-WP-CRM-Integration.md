@@ -16,21 +16,3 @@ This is where your body of the message goes. You can type in your own custom not
 This box is the most important for WP-Invoice & WP-CRM integration. The three options that are outlined are triggers for WP-Invoice plug-in. If you are a busybody and do not have time to track all the paid invoices, by choosing WPI Invoice Paid (Notify Administrator) or (Notify Creator) checkbox you will automatically receive an e-mail letting you know that your client made the payment. Also, when a client pays his/her Invoice, they can receive receipts in the e-mail automatically. 
 
 ![Screenshot of Examples:](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/2016-10-28_1522.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

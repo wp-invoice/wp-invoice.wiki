@@ -1,6 +1,6 @@
 [wp-invoice] shortcode shouldn't show any invoice by itself. It only shows the place on the page where should be your invoice and only if you have this option enabled. 
 
-![](https://usabilitydynamics.uservoice.com/assets/75987998/2014-12-11_1430.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2017/10/9fca935e-00000002.png)
 
 So if you included shortcode [wp-invoice] in the content of the page, users will see just shortcode, not invoice on this page, so be sure users do not have direct link to this page.
 

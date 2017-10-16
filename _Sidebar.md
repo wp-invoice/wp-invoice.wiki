@@ -42,3 +42,5 @@
 * [Page not found (404 error) when trying to view invoice.](Page-not-found-(404-error)-when-trying-to-view-invoice-in-WP-Invoice-plugin)
 * [Empty/Blank Invoice page or just [wp-invoice] instead of invoice.](Empty-Blank-Invoice-page-or-just-%5Bwp-invoice%5D-instead-of-invoice-in-WP-Invoice-plugin)
 * [Redirection Loop on single invoice page](Redirection-Loop-on-single-invoice-page-in-WP-Invoice-plugin)
+
+

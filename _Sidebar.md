@@ -34,6 +34,7 @@
 ### FAQ
 * [Licence Key not activating](Licence-Key-not-activating)
 * [Could not do a request to UsabilityDynamics.com while activating add on](Could-not-do-a-request-to-UsabilityDynamics.com-while-activating-add-on)
+* [Wp admin stuck on the usability dynamics info screen](Updating-of-WP-Invoice-causes-the-wp-admin-to-be-stuck-on-the-usability-dynamics-info-screen.)
 * [How to create custom template for invoice page?](How-to-create-custom-template-for-invoice-page-in-WP-Invoice-plugin%3F)
 * [Plugin throws 404 403 500 error after Save Setting](Plugin-throws-404-403-500-error-after-Save-Setting-in-WP-Invoice-plugin)
 * [PayPal username and Sandbox error](PayPal-username-and-Sandbox-error-in-WP-Invoice-plugin)

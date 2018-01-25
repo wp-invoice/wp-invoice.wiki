@@ -2,6 +2,17 @@ WP-Invoice is a WordPress plugin that adds robust billing and invoicing function
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.
 
+### Available Payment Gateways
+
+* [MerchantPlus.com and other Authorize.net Gateways.](https://www.usabilitydynamics.com/product/wp-invoice/docs/merchantplus-and-other-authorize-gateways-in-wp-invoice-plugin)
+* [PayPal. ](https://www.usabilitydynamics.com/product/wp-invoice/docs/paypal-payment-settings-in-wp-invoice-plugin)
+* Stripe
+* InterKassa (Eastern Europe)
+* 2Checkout
+* [PayPal Pro ( Free Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)
+* [USA ePay (Free Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)
+* [Mijireh Checkout (Free Add-on) ](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout)Supports for over 80 payment gateways.
+
 ---
 
 ### Advanced Billing and Invoicing all within the familiar WordPress control panel.
@@ -56,11 +67,6 @@ There are many extensions and advanced functionality available using our add-ons
 * Sales Visualization. [Power Tools Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-power-tools)
 * Option to sign invoices. [Signature Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-electronic-signature)
 * Additional payment gateways. ([PayPal Pro](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro), [USAePay](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay), [Mijireh Checkout](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) add-ons.)
-* [MerchantPlus.com and other Authorize.net Gateways.](https://github.com/wp-invoice/wp-invoice/wiki/MerchantPlus.com-and-Other-Authorize.net-Gateways)
-* [PayPal.](https://github.com/wp-invoice/wp-invoice/wiki/PayPal) 
-* Stripe
-* InterKassa (Eastern Europe)
-* 2Checkout
 * [PayPal Pro (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)
 * [USA ePay (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)
 * [Mijireh Checkout (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) -

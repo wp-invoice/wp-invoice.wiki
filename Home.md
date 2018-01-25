@@ -13,7 +13,7 @@ How it works: you create an invoice from your WordPress installation’s admin s
 * 2Checkout
 * [PayPal Pro ( Free Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)
 * [USA ePay (Free Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)
-* [Mijireh Checkout (Free Add-on) ](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout)Supports for over 80 payment gateways.
+* [Mijireh Checkout (Free Add-on) ](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout)Supports for over [80 payment gateways.](https://cloudswipe.com/gateways/)
 
 ---
 

@@ -1,3 +1,5 @@
+### Billing & Invoicing Plugin for WordPress - [View how it works.](https://player.vimeo.com/video/27887971?title=0&amp;byline=0&amp;portrait=0)
+
 WP-Invoice is a WordPress plugin that adds robust billing and invoicing functionality to your WordPress site.  You can easily create, edit, and send customized and itemized invoices to your customers without leaving your WordPress control panel.
 
 How it works: you create an invoice from your WordPress installation’s admin section, an email with a brief invoice description and a unique link is sent to your client. Your client follows the special link to your blog, where their invoice is automatically displayed for them. After reviewing the invoice, your client pays their bill and you are immediately notified.

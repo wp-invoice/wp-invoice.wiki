@@ -69,10 +69,6 @@ There are many extensions and advanced functionality available using our add-ons
 * Sales Visualization. [Power Tools Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-power-tools)
 * Option to sign invoices. [Signature Add-on.](https://www.usabilitydynamics.com/product/wp-invoice-electronic-signature)
 * Additional payment gateways. ([PayPal Pro](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro), [USAePay](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay), [Mijireh Checkout](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) add-ons.)
-* [PayPal Pro (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-paypal-pro)
-* [USA ePay (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-usa-epay)
-* [Mijireh Checkout (Add-on)](https://www.usabilitydynamics.com/product/wp-invoice-mijireh-checkout) -
- Supports for over [80 payment gateways](http://www.mijireh.com/docs/payment-gateways/).
 
-Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browse and download add-ons.
+Visit https://www.usabilitydynamics.com/product/wp-invoice/addons to browse and download free add-ons.
 

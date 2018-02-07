@@ -5,6 +5,7 @@
 * [Installing](Installing-WP-Invoice)
 * [Widgets](WP-Invoice-Widgets)
 * [Shortcodes](WP-Invoice-Shortcodes)
+* [Installing Add ons](Installing-WP-Invoice-Add-ons)
 
 ### Get Started
 * [Unified Client Dashboard](Unified-Client-Dashboard)
@@ -27,7 +28,6 @@
 * [MerchantPlus and Other Authorize Gateways](MerchantPlus-and-Other-Authorize-Gateways-in-WP-Invoice-plugin)
 
 ### Extending
-* [Installing Add ons](Installing-WP-Invoice-Add-ons)
 * [Translating](Translating-Wp-Invoice)
 * [API](WP-Invoice-API)
 

@@ -12,7 +12,7 @@ These two fields are the heart of any WordPress post type and an important part 
 
 **Tip:** It is suggested that you use the first example to sum up the services. Remember that you can use any invoice as a template for new invoices, that will make things faster and easier for you if you have clients that buy more or less the same services, or if you have some kind of package deal, that you usually offer to clients (with discounts or not).
 
-*   **The Invoice Content** is a free text you can write for your invoice. This will appear on the invoice display page and PDF invoice, if you have purchased the Premium Feature. You really don’t need to write something here if you don’t want, it is suggested that you use it though.
+*   **The Invoice Content** is a free text you can write for your invoice. This will appear on the invoice display page and PDF invoice. You really don’t need to write something here if you don’t want, it is suggested that you use it though.
 
 Here’s that area filled in:
 
@@ -126,7 +126,7 @@ On the top right of the invoice edit page you will see the Publish metabox. Befo
 
 Here we can see the following options:
 
-*   **Quote:** If checked, this entry will be saved as a quote and not as an invoice. This will enable the discussion feature for the quote and disable payment, until the client has accepted the quote price and you have edited the quote and saved it as an invoice (by unchecking the field and saving it again). **This field only appears if you have purchased the Quotes Premium Feature**.
+*   **Quote:** If checked, this entry will be saved as a quote and not as an invoice. This will enable the discussion feature for the quote and disable payment until the client has accepted the quote price and you have edited the quote and saved it as an invoice (by unchecking the field and saving it again). **This field only appears if you have the Quotes free add-on**.
 
 *   **Allow Partial Payment:** If checked, a field will appear, letting you set the minimum payment for this invoice, and the client will not be forced to pay the full price of the invoice.
 *   **Recurring Bill:** If checked, three new fields will appear for us to set the recurring billing options:

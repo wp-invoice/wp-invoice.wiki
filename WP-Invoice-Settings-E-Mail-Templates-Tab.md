@@ -15,7 +15,8 @@ The email template system of WP-Invoice accepts some dynamic parameters that you
 *   **%type%** is replaced by the word of current object type (invoice, recurring, quote).
 *   **%amount%** is replaced by the total amount of the related invoice.
 *   **%description%** is replaced by the invoice description / content (if set). Note that this is the free text that you create while adding an invoice, not the actual invoice.
-*   **%link%** is replaced by a link to the online page of the related invoice.
+*   **%link%** is replaced by a link to the online page of the related invoice. 
+*   **%link%&format=pdf**  Download a PDF invoice
 *   **%business_name%** is replaced by the business name you have set on WP-Invoice’s settings.
 *   **%business_email%** is replaced by the business email you have set on WP-Invoice’s settings.
 *   **%creator_name%** is replaced by the full name of the related invoice’s creator.
